@@ -58,7 +58,7 @@
 2. Клонируйте репозиторий:
 
 ```bash
-git clone https://github.com/<username>/atm-doverie.git
+git clone https://github.com/neblackcommander/Bank_pr3.git
 ```
 
 3. Откройте файл `Atm.csproj` в Visual Studio.
@@ -88,8 +88,8 @@ git clone https://github.com/<username>/atm-doverie.git
 
 ## Авторы
 
-- Студент группы \_\_\_\_\_\_ — разработка, документация.
-- Руководитель практики — \_\_\_\_\_\_.
+- Студент группы Феоктистов Илья Сергеевич — разработка, документация.
+- Руководитель практики — Коростелев Александр Сергеевич.
 
 ## Лицензия
 
